@@ -11,4 +11,4 @@ python -m pip install -r requirements.txt
 python -m streamlit run app.py
 ```
 
-Адрес приложения: https://ml-dz1-x4cvbhzrntsbdnafywkgn.streamlit.app
+Адрес приложения: [https://ml-dz1-x4cvbhzrntsbdnafywkgn.streamlit.app](https://ml-dz1-x4cvbhzrntsbdnafvywkgn.streamlit.app/)
